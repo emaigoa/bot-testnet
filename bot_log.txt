@@ -1574,3 +1574,6 @@
 [2026-12-21 17:44:19 UTC] Bot iniciado — ETHUSDT 4h — modo: TESTNET (ordenes reales con dinero ficticio)
 [2026-12-21 17:44:19 UTC] Reloj sincronizado con Binance (desfase local: -52 ms)
 [2026-12-21 17:44:20 UTC] TESTNET: posicion abierta +1.044 ETH @ 1907.97 — los brackets del exchange la manejan.
+[2026-12-22 02:00:37 UTC] Bot iniciado — ETHUSDT 4h — modo: TESTNET (ordenes reales con dinero ficticio)
+[2026-12-22 02:00:38 UTC] Reloj sincronizado con Binance (desfase local: -53 ms)
+[2026-12-22 02:00:38 UTC] TESTNET: posicion abierta +1.044 ETH @ 1907.97 — los brackets del exchange la manejan.
